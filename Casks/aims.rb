@@ -1,13 +1,13 @@
 cask "aims" do
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     on_arm do
-      sha256 "0fd7ef5137949a8b215e359ce1f970d2b52fc2b2bf0a92f7a9765c678ad8bd4c"
+      sha256 "3f77f419e5d85ac5bc681da28b103162636aa1fa5cb71c26e817c4e49e224cb8"
       url "https://github.com/doguyilmaz/aims/releases/download/v#{version}/aims_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1c1cc8b7f5386271e2ccb9296008f69764e3b5f566c437bed8f0c6a631e53c05"
+      sha256 "93d101d19f2d5ebeb7be8e8123bf964f939adf8c6beaf04ae5e9d0e45376d7bc"
       url "https://github.com/doguyilmaz/aims/releases/download/v#{version}/aims_#{version}_darwin_amd64.tar.gz"
     end
 
@@ -16,11 +16,11 @@ cask "aims" do
   end
   on_linux do
     on_arm do
-      sha256 "7395a63186e0bf582e00a8ba3f6b979b34e60af0e5bdca7e780262c29b9164a0"
+      sha256 "15f7dbb2a3f039f69d0a26a4072ac94550e219a7ab36262908c68b2dd3c28dde"
       url "https://github.com/doguyilmaz/aims/releases/download/v#{version}/aims_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7ac775fc85eaa4fa712252b38095d3f22e6c6a92a08479da32d2e94445e719a1"
+      sha256 "ff1453b69a8b49dd9004e48d4138667c7eeae8cb80c5abec4e995ae138caf4a1"
       url "https://github.com/doguyilmaz/aims/releases/download/v#{version}/aims_#{version}_linux_amd64.tar.gz"
     end
 
