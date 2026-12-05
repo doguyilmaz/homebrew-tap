@@ -3,6 +3,12 @@
   "packages": {
     "aims": [
       {
+        "tag": "v0.7.1",
+        "releaseId": 470510232,
+        "checksums": "217b91a52719ba80560998277268b49d0b86222f49d6510c2d83ddaf3ad0967a",
+        "status": "publishing"
+      },
+      {
         "tag": "v0.7.0",
         "releaseId": 468279449,
         "checksums": "dcae530f4b02f3362916bdae68ea984e819c674957b50830a89b558afd9a1b06",
