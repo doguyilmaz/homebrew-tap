@@ -6,7 +6,7 @@
         "tag": "v0.9.1",
         "releaseId": 470749769,
         "checksums": "90f57d91220d7f73c632dfcceab5139b15ee63b2e470d3f9440ee90624ad266e",
-        "status": "publishing"
+        "status": "published"
       },
       {
         "tag": "v0.8.0",
@@ -128,7 +128,7 @@
         "tag": "v0.9.1",
         "releaseId": 470749769,
         "checksums": "90f57d91220d7f73c632dfcceab5139b15ee63b2e470d3f9440ee90624ad266e",
-        "status": "publishing",
+        "status": "published",
         "app": {
           "macos": "sonoma",
           "identifiers": [
