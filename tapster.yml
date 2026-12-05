@@ -24,7 +24,7 @@ packages:
       linux-arm64: "aims_{version}_linux_arm64.tar.gz"
       windows-amd64: "aims_{version}_windows_amd64.zip"
     scoop: true
-    homepage: "https://aims.apps.doguyilmaz.com/"
+    homepage: "https://aims.doguyilmaz.com"
     license: MIT
     completions:
       bash: completions/aims.bash
@@ -39,6 +39,20 @@ packages:
         trash: ["~/Library/LaunchAgents/com.doguyilmaz.aims.keepalive.plist"]
     description: "Several Claude Code and Codex accounts on one machine"
     linux: true
+  - name: aims-usage
+    repo: doguyilmaz/aims
+    kind: app
+    app: Aims Usage.app
+    bundle_id: com.doguyilmaz.aims.usage
+    assets:
+      darwin-universal: "Aims-Usage-{version}.app.tar.gz"
+    dmg:
+      name: "Aims-Usage-{version}.dmg"
+    sparkle:
+      key: aimsusage
+      public_key: "mkkg3Dr+CJkB3jrcSAdH5U/9U7OzbefJGpvjibZCsdc="
+    homepage: "https://aims.doguyilmaz.com"
+    description: "Claude Code and Codex usage in the menu bar"
   - name: ebb
     repo: doguyilmaz/ebb
     kind: go
