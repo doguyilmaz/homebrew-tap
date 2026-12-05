@@ -1,13 +1,13 @@
 cask "aims" do
-  version "0.7.1"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      sha256 "2522a20ae232d09f4752f9f5cf4d1decbc04c39022acf7cf5f9fc7077b2b5e34"
+      sha256 "e03cf9eefaa657f72f8ede403d4ee09cff25f4a0857e4d42be5acd8c81b9b68f"
       url "https://github.com/doguyilmaz/aims/releases/download/v#{version}/aims_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5d3b290aa46c9a394ca6853c202acb3e316e2dccc48f89521498a79fd2129a0a"
+      sha256 "8c002506d2074df2c8742f226da2fd187ea7f3b6e8be24a1cfdd4e060f9d6701"
       url "https://github.com/doguyilmaz/aims/releases/download/v#{version}/aims_#{version}_darwin_amd64.tar.gz"
     end
 
@@ -16,11 +16,11 @@ cask "aims" do
   end
   on_linux do
     on_arm do
-      sha256 "31e4f74bfba2add52decba67c6652477331a1d8f0e09e8eb09bff994b905a4d4"
+      sha256 "ad200ec60d9837dbe5d6811f7cc8b988d9da3e66591c3d7c2ff3fe541d6d34e9"
       url "https://github.com/doguyilmaz/aims/releases/download/v#{version}/aims_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "336c75213c83f30fb46647551e5c6ae13b2e4c26fd8fc02aa67d667a6c8a9365"
+      sha256 "0e3523b350aa1051f492936bdc48de15f11048bd6c50056e07794a34da79efb9"
       url "https://github.com/doguyilmaz/aims/releases/download/v#{version}/aims_#{version}_linux_amd64.tar.gz"
     end
 
@@ -29,7 +29,7 @@ cask "aims" do
 
   name "aims"
   desc "Several Claude Code and Codex accounts on one machine"
-  homepage "https://aims.apps.doguyilmaz.com/"
+  homepage "https://aims.doguyilmaz.com"
 
   livecheck do
     skip "tapster"
