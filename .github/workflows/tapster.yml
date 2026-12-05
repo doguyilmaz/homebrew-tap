@@ -102,7 +102,7 @@ jobs:
         if: ${{ !cancelled() }}
         uses: doguyilmaz/tapster@0c9541ddfba9dd6bd5c38b4113cccf892f7bda4c # v2.4.0
         with: { mode: sparkle, template: 2 }
-        env: {}
+        env: { SPARKLE_KEY_AIMSUSAGE: "${{ secrets.SPARKLE_KEY_AIMSUSAGE }}" }
       - name: Publish the signed releases
         id: publish
         if: ${{ !cancelled() }}
