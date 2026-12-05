@@ -123,6 +123,12 @@
     ],
     "tapster": [
       {
+        "tag": "v2.4.1",
+        "releaseId": 470476021,
+        "checksums": "912b85113806e75d7ea8fa44fc2d1483fb691b72f986fd6cb5acecc6deb01d0a",
+        "status": "publishing"
+      },
+      {
         "tag": "v2.4.0",
         "releaseId": 470465352,
         "checksums": "891b9fa74e456b9bc6493ce479e74637049c196aa66f3bd7cbf0247e8e9f7ff0",
