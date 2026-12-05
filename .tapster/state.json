@@ -126,7 +126,7 @@
         "tag": "v2.4.1",
         "releaseId": 470476021,
         "checksums": "912b85113806e75d7ea8fa44fc2d1483fb691b72f986fd6cb5acecc6deb01d0a",
-        "status": "publishing"
+        "status": "published"
       },
       {
         "tag": "v2.4.0",
@@ -240,12 +240,6 @@
         "tag": "v1.5.0",
         "releaseId": 419017512,
         "checksums": "2173af5a54e9fba880f2e6079e8a66d281c085f36012fcdffca092d2c04fb3c5",
-        "status": "published"
-      },
-      {
-        "tag": "v1.4.0",
-        "releaseId": 418466750,
-        "checksums": "b7c7cf2a877ddd30a2a5b995bb5669f885c3cbc2d71307072bbc8f2d22c86f98",
         "status": "published"
       }
     ]
