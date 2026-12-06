@@ -1,6 +1,6 @@
 cask "aims-usage" do
-  version "0.11.0"
-  sha256 "401707a0797f6a9e1f24346063ed09bcf676ddcdab8a2a2da3016fef01ee4d9f"
+  version "0.11.1"
+  sha256 "d20913a4a914994f7ff6defd80e6633259bc13e41b65365e308025b18c6a9d42"
 
   url "https://github.com/doguyilmaz/aims/releases/download/v#{version}/Aims-Usage-#{version}.dmg"
   name "Aims Usage"
