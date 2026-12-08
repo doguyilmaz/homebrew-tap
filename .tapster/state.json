@@ -6,7 +6,7 @@
         "tag": "v0.13.0",
         "releaseId": 473680986,
         "checksums": "dd2a30ebec70ab2eed16a610ca05b758210abba68283adc6f77d11b53f5e4661",
-        "status": "publishing"
+        "status": "published"
       },
       {
         "tag": "v0.12.0",
@@ -121,12 +121,6 @@
         "releaseId": 430591825,
         "checksums": "a2b4212d25f4ead5e4925092bfe43cfd5ee373173b9450c7a3375ed304ba82b2",
         "status": "published"
-      },
-      {
-        "tag": "v0.4.2",
-        "releaseId": 430218782,
-        "checksums": "38d4cab9dd74f0af0501eab1ca1a0e660fc5ad5ea171666b08c66e486230ca21",
-        "status": "published"
       }
     ],
     "aims-usage": [
@@ -134,7 +128,7 @@
         "tag": "v0.13.0",
         "releaseId": 473680986,
         "checksums": "dd2a30ebec70ab2eed16a610ca05b758210abba68283adc6f77d11b53f5e4661",
-        "status": "publishing",
+        "status": "published",
         "app": {
           "macos": "sonoma",
           "identifiers": [
