@@ -3,6 +3,12 @@
   "packages": {
     "aims": [
       {
+        "tag": "v0.21.1",
+        "releaseId": 474478925,
+        "checksums": "f7c722600579330074498081b28b02ef470fd43e7e32f09233597fafdd0585e7",
+        "status": "publishing"
+      },
+      {
         "tag": "v0.21.0",
         "releaseId": 474461724,
         "checksums": "e54a49d95a88d66bd56ef4f65259d1f40b64710aef30074d08740151c682659a",
@@ -124,6 +130,24 @@
       }
     ],
     "aims-usage": [
+      {
+        "tag": "v0.21.1",
+        "releaseId": 474478925,
+        "checksums": "f7c722600579330074498081b28b02ef470fd43e7e32f09233597fafdd0585e7",
+        "status": "publishing",
+        "app": {
+          "macos": "sonoma",
+          "identifiers": [
+            "org.sparkle-project.DownloaderService",
+            "org.sparkle-project.InstallerLauncher",
+            "com.doguyilmaz.aims.usage.Autoupdate",
+            "org.sparkle-project.Sparkle.Updater",
+            "org.sparkle-project.Sparkle",
+            "com.doguyilmaz.aims.usage.aims",
+            "com.doguyilmaz.aims.usage"
+          ]
+        }
+      },
       {
         "tag": "v0.21.0",
         "releaseId": 474461724,
