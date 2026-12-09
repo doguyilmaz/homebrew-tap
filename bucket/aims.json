@@ -1,12 +1,12 @@
 {
-  "version": "0.22.1",
+  "version": "0.22.2",
   "description": "Several Claude Code and Codex accounts on one machine",
   "homepage": "https://aims.doguyilmaz.com",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/doguyilmaz/aims/releases/download/v0.22.1/aims_0.22.1_windows_amd64.zip",
-      "hash": "0eb1f8c05ee5de640327f749ea126943ae7dec1adaca858894a2da69227874fa"
+      "url": "https://github.com/doguyilmaz/aims/releases/download/v0.22.2/aims_0.22.2_windows_amd64.zip",
+      "hash": "cd1bd5f1c2edaf1d9942941c9a826f01044ffe419e0520aa7e9152131a9d5654"
     }
   },
   "bin": "aims.exe"
