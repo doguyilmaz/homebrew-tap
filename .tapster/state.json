@@ -6,7 +6,7 @@
         "tag": "v0.26.0",
         "releaseId": 478325221,
         "checksums": "0b91efbde96b6beee768c1fc6c20ea3a9e49d26a31752e4716465c87163ea2fa",
-        "status": "publishing"
+        "status": "published"
       },
       {
         "tag": "v0.25.0",
@@ -120,12 +120,6 @@
         "tag": "v0.15.0",
         "releaseId": 474293148,
         "checksums": "70baf0cca61fb196a5d252415c0b42d4ede3c275ed0ced5740701b9cc27a29f4",
-        "status": "published"
-      },
-      {
-        "tag": "v0.14.0",
-        "releaseId": 474056219,
-        "checksums": "55004edd359a05a46edd4c7bf2432f51be99234190a260a2df6215ea5127982d",
         "status": "published"
       }
     ],
@@ -134,7 +128,7 @@
         "tag": "v0.26.0",
         "releaseId": 478325221,
         "checksums": "0b91efbde96b6beee768c1fc6c20ea3a9e49d26a31752e4716465c87163ea2fa",
-        "status": "publishing",
+        "status": "published",
         "app": {
           "macos": "sonoma",
           "identifiers": [
@@ -476,24 +470,6 @@
         "tag": "v0.15.0",
         "releaseId": 474293148,
         "checksums": "70baf0cca61fb196a5d252415c0b42d4ede3c275ed0ced5740701b9cc27a29f4",
-        "status": "published",
-        "app": {
-          "macos": "sonoma",
-          "identifiers": [
-            "org.sparkle-project.DownloaderService",
-            "org.sparkle-project.InstallerLauncher",
-            "com.doguyilmaz.aims.usage.Autoupdate",
-            "org.sparkle-project.Sparkle.Updater",
-            "org.sparkle-project.Sparkle",
-            "com.doguyilmaz.aims.usage.aims",
-            "com.doguyilmaz.aims.usage"
-          ]
-        }
-      },
-      {
-        "tag": "v0.14.0",
-        "releaseId": 474056219,
-        "checksums": "55004edd359a05a46edd4c7bf2432f51be99234190a260a2df6215ea5127982d",
         "status": "published",
         "app": {
           "macos": "sonoma",
