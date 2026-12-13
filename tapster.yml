@@ -64,8 +64,8 @@ packages:
     license: MIT
     app:
       name: "ebb.app"
-      bundle_id: com.doguyilmaz.ebb
-      binaries: ["Contents/MacOS/ebb"]
+      bundle_id: com.doguyilmaz.ebb.desktop
+      binaries: ["Contents/Helpers/ebb"]
     cask:
       uninstall:
         launchctl: ["com.doguyilmaz.ebb"]
