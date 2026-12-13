@@ -487,6 +487,12 @@
     ],
     "ebb": [
       {
+        "tag": "v0.2.1",
+        "releaseId": 480591453,
+        "checksums": "7535d2f6645cf28dcdda6ff52d577e8ed39cf81c12f78dbb80239e3be4e2a844",
+        "status": "published"
+      },
+      {
         "tag": "v0.1.7",
         "releaseId": 418353436,
         "checksums": "416652d41d45f7cc84dabd0be83731a7e352b97fd8371339425e467edf4679df",

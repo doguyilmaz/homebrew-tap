@@ -1,8 +1,8 @@
 cask "ebb" do
-  version "0.1.7"
+  version "0.2.1"
 
   on_macos do
-    sha256 "eea3b0762d1614d47de979624abd71a60ae2d407ce1e482be2602cf3926671b4"
+    sha256 "f576351ddfec8cd41bee13673eb47289b439a982403de05086fbfcfe5ac7bc0d"
 
     url "https://github.com/doguyilmaz/ebb/releases/download/v#{version}/ebb_#{version}_darwin_universal.tar.gz"
   end
@@ -18,7 +18,7 @@ cask "ebb" do
   depends_on :macos
 
   app "ebb.app"
-  binary "#{appdir}/ebb.app/Contents/MacOS/ebb"
+  binary "#{appdir}/ebb.app/Contents/Helpers/ebb"
 
   uninstall launchctl: "com.doguyilmaz.ebb"
 
