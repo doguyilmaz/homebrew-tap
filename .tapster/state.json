@@ -503,6 +503,12 @@
     ],
     "tapster": [
       {
+        "tag": "v2.5.0",
+        "releaseId": 480378835,
+        "checksums": "aef6de800a66c804984e99b82ef739c45d7d47fa26e93c5d71d12097baecce3c",
+        "status": "publishing"
+      },
+      {
         "tag": "v2.4.3",
         "releaseId": 470580382,
         "checksums": "311618ae0f9971a6004d11a8d862f803a584085c8d333a426891723614ccd267",
