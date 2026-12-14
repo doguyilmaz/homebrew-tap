@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Set up coding agents for each project from your own library",
   "homepage": "https://github.com/doguyilmaz/rigshelf",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/doguyilmaz/rigshelf/releases/download/v0.2.0/rigshelf_0.2.0_windows_amd64.zip",
-      "hash": "f2707573946cac5e9cbfbed4198c5ad7200629a909ff0a545c1fca422bd429d3"
+      "url": "https://github.com/doguyilmaz/rigshelf/releases/download/v0.2.1/rigshelf_0.2.1_windows_amd64.zip",
+      "hash": "fff48f0272ebe02a4e5b1fd8d2e0c658bfd4bc2b53272afa77798f59ed646e41"
     }
   },
   "bin": "rigshelf.exe"

@@ -501,6 +501,12 @@
     ],
     "rigshelf": [
       {
+        "tag": "v0.2.1",
+        "releaseId": 482012617,
+        "checksums": "c38a22b14789870d7a0ea64951136419e092f1d551ac8631df050d141b94a609",
+        "status": "published"
+      },
+      {
         "tag": "v0.2.0",
         "releaseId": 481438990,
         "checksums": "f833d8235a50206889b2d8fd8d9dd3715b38407aadaf5f445132f27bf891847b",
