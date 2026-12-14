@@ -521,6 +521,12 @@
     ],
     "tapster": [
       {
+        "tag": "v2.6.4",
+        "releaseId": 482380022,
+        "checksums": "4b1591462df6ae3260a327b145c494db26ec778a20d581f79b2b96b79a1ca082",
+        "status": "published"
+      },
+      {
         "tag": "v2.6.3",
         "releaseId": 482257015,
         "checksums": "d3c19dec8890ca43a2b347d9f024ca014c4f0790a9d437e64e2347601b259579",
@@ -632,12 +638,6 @@
         "tag": "v1.7.2",
         "releaseId": 420379360,
         "checksums": "e75c1a849275fe244b31a7754b9be32d49cee8eabcc475064c748bf82ca16b67",
-        "status": "published"
-      },
-      {
-        "tag": "v1.7.1",
-        "releaseId": 420365243,
-        "checksums": "69fba909d123811c6421c7e265bbcf7b14e6a7488261e02708c38b9c04e58bb6",
         "status": "published"
       }
     ]
