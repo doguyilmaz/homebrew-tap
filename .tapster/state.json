@@ -499,6 +499,43 @@
         "status": "published"
       }
     ],
+    "hafifpix": [
+      {
+        "tag": "v2.0.2",
+        "releaseId": 482387939,
+        "checksums": "e1c9365ce9e76bec6dab0804788febf6a8d5e2acf5726163b151dbf399ba2051",
+        "status": "published",
+        "app": {
+          "macos": "sequoia",
+          "identifiers": [
+            "org.sparkle-project.DownloaderService",
+            "org.sparkle-project.InstallerLauncher",
+            "com.doguyilmaz.HafifPix.Autoupdate",
+            "org.sparkle-project.Sparkle.Updater",
+            "org.sparkle-project.Sparkle",
+            "com.doguyilmaz.HafifPix.cwebp",
+            "com.doguyilmaz.HafifPix.gif2webp",
+            "com.doguyilmaz.HafifPix.gifsicle",
+            "com.doguyilmaz.HafifPix.hafif",
+            "com.doguyilmaz.HafifPix.jpegoptim",
+            "com.doguyilmaz.HafifPix.jpegtran",
+            "com.doguyilmaz.HafifPix.oxipng",
+            "com.doguyilmaz.HafifPix.pngquant",
+            "com.doguyilmaz.HafifPix.libgif.dylib",
+            "com.doguyilmaz.HafifPix.libjpeg.62.dylib",
+            "com.doguyilmaz.HafifPix.libjpeg.8.dylib",
+            "com.doguyilmaz.HafifPix.liblcms2.2.dylib",
+            "com.doguyilmaz.HafifPix.libpng16.16.dylib",
+            "com.doguyilmaz.HafifPix.libsharpyuv.0.dylib",
+            "com.doguyilmaz.HafifPix.libwebp.7.dylib",
+            "com.doguyilmaz.HafifPix.libwebpdemux.2.dylib",
+            "com.doguyilmaz.HafifPix.libwebpmux.3.dylib",
+            "com.doguyilmaz.HafifPix"
+          ],
+          "build": "100013"
+        }
+      }
+    ],
     "rigshelf": [
       {
         "tag": "v0.2.1",
