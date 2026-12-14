@@ -84,3 +84,15 @@ packages:
       windows-amd64: "rigshelf_{version}_windows_amd64.zip"
     scoop: true
     description: "Set up coding agents for each project from your own library"
+  - name: hafifpix
+    repo: doguyilmaz/hafifpix
+    kind: app
+    app: HafifPix.app
+    bundle_id: com.doguyilmaz.HafifPix
+    assets:
+      darwin-arm64: "HafifPix-{version}.app.tar.gz"
+    dmg:
+      name: "HafifPix-{version}.dmg"
+    sparkle:
+      key: hafifpix
+      public_key: "j6ODlGaJePRaQypW8ezxZQBAwj2+TkAo0Sg/51fPN8o="
