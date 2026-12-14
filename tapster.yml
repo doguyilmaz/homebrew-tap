@@ -87,6 +87,14 @@ packages:
   - name: hafifpix
     repo: doguyilmaz/hafifpix
     kind: app
+    description: "Optimize and convert images in batches"
+    cask:
+      binaries: ["Contents/Resources/bin/hafif"]
+      zap:
+        trash:
+          - "~/Library/Caches/com.doguyilmaz.HafifPix"
+          - "~/Library/HTTPStorages/com.doguyilmaz.HafifPix"
+          - "~/Library/Preferences/com.doguyilmaz.HafifPix.plist"
     app: HafifPix.app
     bundle_id: com.doguyilmaz.HafifPix
     assets:
