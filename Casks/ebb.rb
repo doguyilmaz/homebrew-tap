@@ -1,8 +1,8 @@
 cask "ebb" do
-  version "0.2.1"
+  version "0.3.0"
 
   on_macos do
-    sha256 "f576351ddfec8cd41bee13673eb47289b439a982403de05086fbfcfe5ac7bc0d"
+    sha256 "ee3f4fdd8278aabc7161acc6a9ed61e7c21c861732f2a1b2ab41705ffd96c350"
 
     url "https://github.com/doguyilmaz/ebb/releases/download/v#{version}/ebb_#{version}_darwin_universal.tar.gz"
   end
