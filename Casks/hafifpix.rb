@@ -1,6 +1,6 @@
 cask "hafifpix" do
-  version "2.0.2"
-  sha256 "0622972df041ae895f86c9c7020f7cfd7a620f13167cd5370088e77f162f94c3"
+  version "2.0.3"
+  sha256 "51bc00f1b737b495dca4d76db926295ebac358ef17d1b00c80da9535c7b754d6"
 
   url "https://github.com/doguyilmaz/hafifpix/releases/download/v#{version}/HafifPix-#{version}.dmg"
   name "HafifPix"
