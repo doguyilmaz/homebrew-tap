@@ -104,3 +104,5 @@ packages:
     sparkle:
       key: hafifpix
       public_key: "j6ODlGaJePRaQypW8ezxZQBAwj2+TkAo0Sg/51fPN8o="
+      next_key: hafifpix2
+      next_public_key: +xlWSMQQKSYZfavy7eRvUrr+R8tPU30ShMdxcvEMba8=
