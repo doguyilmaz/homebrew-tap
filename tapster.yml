@@ -56,21 +56,23 @@ packages:
   - name: ebb
     repo: doguyilmaz/ebb
     kind: go
-    binaries: [ebb]
+    binaries: [ ebb ]
     assets:
-      darwin-universal: "ebb_{version}_darwin_universal.tar.gz"
+      darwin-arm64: ebb_{version}_darwin_arm64.tar.gz
+      darwin-amd64: ebb_{version}_darwin_amd64.tar.gz
     scoop: false
     homepage: "https://github.com/doguyilmaz/ebb"
     license: MIT
     app:
       name: "ebb.app"
       bundle_id: com.doguyilmaz.ebb
-      binaries: ["Contents/Helpers/ebb"]
+      binaries: [ "Contents/Helpers/ebb" ]
+      disk_images: true
     cask:
       uninstall:
-        launchctl: ["com.doguyilmaz.ebb"]
+        launchctl: [ "com.doguyilmaz.ebb" ]
       zap:
-        trash: ["~/.config/ebb","~/.local/state/ebb"]
+        trash: [ "~/.config/ebb", "~/.local/state/ebb" ]
     description: "See where your disk space went and win it back safely"
   - name: rigshelf
     repo: doguyilmaz/rigshelf
