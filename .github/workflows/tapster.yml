@@ -102,7 +102,7 @@ jobs:
         if: ${{ !cancelled() }}
         uses: doguyilmaz/tapster@af49ff231c0906066c83b60f56d57c62f47bc729 # v2.6.8
         with: { mode: sparkle, template: 2 }
-        env: { SPARKLE_KEY_AIMSUSAGE: "${{ secrets.SPARKLE_KEY_AIMSUSAGE }}", SPARKLE_KEY_HAFIFPIX2: "${{ secrets.SPARKLE_KEY_HAFIFPIX2 }}" }
+        env: { SPARKLE_KEY_AIMSUSAGE: "${{ secrets.SPARKLE_KEY_AIMSUSAGE }}", SPARKLE_KEY_HAFIFPIX2: "${{ secrets.SPARKLE_KEY_HAFIFPIX2 }}", SPARKLE_KEY_EBB: "${{ secrets.SPARKLE_KEY_EBB }}" }
       - name: Publish the signed releases
         id: publish
         if: ${{ !cancelled() }}
