@@ -74,6 +74,9 @@ packages:
       zap:
         trash: [ "~/.config/ebb", "~/.local/state/ebb" ]
     description: "See where your disk space went and win it back safely"
+    sparkle:
+      key: ebb
+      public_key: "xfopKR+7m8HfyCseNCEEAHfE45nWPL8jN2r4GBpq/CU="
   - name: rigshelf
     repo: doguyilmaz/rigshelf
     kind: bun
