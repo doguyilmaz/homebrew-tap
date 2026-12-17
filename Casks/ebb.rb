@@ -1,13 +1,13 @@
 cask "ebb" do
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     on_arm do
-      sha256 "38bbb56ca14889afb011369ac96f256e663436aa970811fe0aaa31e378c87109"
+      sha256 "34aaf79fe62d2d306374a9a72ed5f1f756135d8badf7a09416248a32f855f383"
       url "https://github.com/doguyilmaz/ebb/releases/download/v#{version}/ebb_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "acca8d2122493e186387a22f5fec716f3ee550be5676a73e18a366f628d269b0"
+      sha256 "70a5cb0e1b6a86d4036961840b8b692a79357b462d2e45defadc0f233be552f1"
       url "https://github.com/doguyilmaz/ebb/releases/download/v#{version}/ebb_#{version}_darwin_amd64.tar.gz"
     end
   end
