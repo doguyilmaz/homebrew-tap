@@ -20,5 +20,9 @@ cask "hafifpix" do
 
   uninstall quit: "com.doguyilmaz.HafifPix"
 
-  zap trash: ["~/Library/Caches/com.doguyilmaz.HafifPix", "~/Library/HTTPStorages/com.doguyilmaz.HafifPix", "~/Library/Preferences/com.doguyilmaz.HafifPix.plist"]
+  zap trash: [
+    "~/Library/Caches/com.doguyilmaz.HafifPix",
+    "~/Library/HTTPStorages/com.doguyilmaz.HafifPix",
+    "~/Library/Preferences/com.doguyilmaz.HafifPix.plist",
+  ]
 end
