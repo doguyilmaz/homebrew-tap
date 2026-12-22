@@ -3,6 +3,12 @@
   "packages": {
     "aims": [
       {
+        "tag": "v0.32.0",
+        "releaseId": 492140046,
+        "checksums": "71c22c386ec3e03c4a65616b8935ce654b3ecff210669a80cdbf1f1e18fb5f7a",
+        "status": "published"
+      },
+      {
         "tag": "v0.31.0",
         "releaseId": 492107034,
         "checksums": "778909523bd33edf37034818c73b05d906345cb51f8bc1be363d7a48c91b5af7",
@@ -114,17 +120,29 @@
         "tag": "v0.21.1",
         "releaseId": 474478925,
         "checksums": "f7c722600579330074498081b28b02ef470fd43e7e32f09233597fafdd0585e7",
-        "status": "published"
-      },
-      {
-        "tag": "v0.21.0",
-        "releaseId": 474461724,
-        "checksums": "e54a49d95a88d66bd56ef4f65259d1f40b64710aef30074d08740151c682659a",
         "status": "published"
       }
     ],
     "aims-usage": [
       {
+        "tag": "v0.32.0",
+        "releaseId": 492140046,
+        "checksums": "71c22c386ec3e03c4a65616b8935ce654b3ecff210669a80cdbf1f1e18fb5f7a",
+        "status": "published",
+        "app": {
+          "macos": "sonoma",
+          "identifiers": [
+            "org.sparkle-project.DownloaderService",
+            "org.sparkle-project.InstallerLauncher",
+            "com.doguyilmaz.aims.usage.Autoupdate",
+            "org.sparkle-project.Sparkle.Updater",
+            "org.sparkle-project.Sparkle",
+            "com.doguyilmaz.aims.usage.aims",
+            "com.doguyilmaz.aims.usage"
+          ]
+        }
+      },
+      {
         "tag": "v0.31.0",
         "releaseId": 492107034,
         "checksums": "778909523bd33edf37034818c73b05d906345cb51f8bc1be363d7a48c91b5af7",
@@ -452,24 +470,6 @@
         "tag": "v0.21.1",
         "releaseId": 474478925,
         "checksums": "f7c722600579330074498081b28b02ef470fd43e7e32f09233597fafdd0585e7",
-        "status": "published",
-        "app": {
-          "macos": "sonoma",
-          "identifiers": [
-            "org.sparkle-project.DownloaderService",
-            "org.sparkle-project.InstallerLauncher",
-            "com.doguyilmaz.aims.usage.Autoupdate",
-            "org.sparkle-project.Sparkle.Updater",
-            "org.sparkle-project.Sparkle",
-            "com.doguyilmaz.aims.usage.aims",
-            "com.doguyilmaz.aims.usage"
-          ]
-        }
-      },
-      {
-        "tag": "v0.21.0",
-        "releaseId": 474461724,
-        "checksums": "e54a49d95a88d66bd56ef4f65259d1f40b64710aef30074d08740151c682659a",
         "status": "published",
         "app": {
           "macos": "sonoma",
