@@ -109,3 +109,12 @@ packages:
     sparkle:
       key: hafifpix2
       public_key: "+xlWSMQQKSYZfavy7eRvUrr+R8tPU30ShMdxcvEMba8="
+  - name: evertape
+    repo: doguyilmaz/evertape
+    kind: app
+    app: Evertape.app
+    bundle_id: local.evertape.mac
+    assets:
+      darwin-arm64: "Evertape-{version}.app.tar.gz"
+    dmg:
+      name: "Evertape-{version}.dmg"
