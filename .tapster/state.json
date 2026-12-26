@@ -525,16 +525,16 @@
     "evertape": [
       {
         "tag": "v0.1.0",
-        "releaseId": 498934287,
-        "checksums": "c80173f592f3ab7de0dd381f4376732b92db567364d421c888ca2058894fd654",
+        "releaseId": 498944065,
+        "checksums": "9d2cd59b745d592ee435cce85b71658b9a27878f78f7055a600948d69453151b",
         "status": "published",
         "app": {
           "macos": "sequoia",
           "identifiers": [
-            "local.evertape.mac.evertape-server",
-            "local.evertape.mac"
+            "com.doguyilmaz.evertape.server",
+            "com.doguyilmaz.evertape"
           ],
-          "build": "1"
+          "build": "2"
         }
       }
     ],
