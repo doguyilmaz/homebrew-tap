@@ -113,8 +113,11 @@ packages:
     repo: doguyilmaz/evertape
     kind: app
     app: Evertape.app
-    bundle_id: local.evertape.mac
+    bundle_id: com.doguyilmaz.evertape
     assets:
       darwin-arm64: "Evertape-{version}.app.tar.gz"
     dmg:
       name: "Evertape-{version}.dmg"
+    code:
+      Contents/MacOS/evertape-server:
+        identifier: com.doguyilmaz.evertape.server
