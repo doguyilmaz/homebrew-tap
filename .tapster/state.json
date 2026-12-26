@@ -522,6 +522,22 @@
         "status": "published"
       }
     ],
+    "evertape": [
+      {
+        "tag": "v0.1.0",
+        "releaseId": 498934287,
+        "checksums": "c80173f592f3ab7de0dd381f4376732b92db567364d421c888ca2058894fd654",
+        "status": "published",
+        "app": {
+          "macos": "sequoia",
+          "identifiers": [
+            "local.evertape.mac.evertape-server",
+            "local.evertape.mac"
+          ],
+          "build": "1"
+        }
+      }
+    ],
     "hafifpix": [
       {
         "tag": "v2.0.3",
