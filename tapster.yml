@@ -121,3 +121,15 @@ packages:
     code:
       Contents/MacOS/evertape-server:
         identifier: com.doguyilmaz.evertape.server
+  - name: semulator
+    repo: doguyilmaz/semulator
+    kind: app
+    app: Semulator.app
+    bundle_id: com.doguyilmaz.semulator
+    assets:
+      darwin-arm64: "Semulator-{version}.app.tar.gz"
+    dmg:
+      name: "Semulator-{version}.dmg"
+    sparkle:
+      key: semulator
+      public_key: "Z6kWwDORzK5E9tKyPvhX/pogqr6toRoQ0yBueetiwFY="
