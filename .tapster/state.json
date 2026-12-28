@@ -690,6 +690,26 @@
           ],
           "build": "3"
         }
+      },
+      {
+        "tag": "v0.1.1",
+        "releaseId": 498978932,
+        "checksums": "6ab2fed27b2b05a44775a7717acfcf6cabe92548179e0059be25166da52db10c",
+        "status": "published",
+        "app": {
+          "macos": "sonoma",
+          "identifiers": [
+            "org.sparkle-project.DownloaderService",
+            "org.sparkle-project.InstallerLauncher",
+            "com.doguyilmaz.semulator.Autoupdate",
+            "org.sparkle-project.Sparkle.Updater",
+            "org.sparkle-project.Sparkle",
+            "com.doguyilmaz.semulator.panel",
+            "com.doguyilmaz.semulator.semu",
+            "com.doguyilmaz.semulator"
+          ],
+          "build": "2"
+        }
       }
     ],
     "tapster": [
