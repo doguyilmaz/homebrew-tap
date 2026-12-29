@@ -121,6 +121,9 @@ packages:
     code:
       Contents/MacOS/evertape-server:
         identifier: com.doguyilmaz.evertape.server
+    sparkle:
+      key: evertape
+      public_key: "SoNLdXxZd22d4IVqaYZClhjORvAmtDbKOTuKKypAU6U="
   - name: semulator
     repo: doguyilmaz/semulator
     kind: app
