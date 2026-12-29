@@ -1,23 +1,23 @@
 cask "tapster" do
-  version "2.13.0"
+  version "2.14.0"
 
   on_macos do
     on_arm do
-      sha256 "3f2c1953bc96ca1d199106fd0da7f384644ef60c8b1bbe882c7fad6c7902242e"
+      sha256 "c9a6216fb7c8e535655931de573738cb300830323b0dfc85c2082d50383a8411"
       url "https://github.com/doguyilmaz/tapster/releases/download/v#{version}/tapster_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "606173df8a40f4760e9e3198589178351c9f48b88ba299c8412eda96ef014653"
+      sha256 "f71cfd845d983f2f4d860cff3c5ffab660b329e0f7cf0be4fefdabcbc6e3523d"
       url "https://github.com/doguyilmaz/tapster/releases/download/v#{version}/tapster_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "54cad7a5dd0be2637c34f5da0818b3205849327058c54510e3fb2380155452da"
+      sha256 "ddcdeb18ed8d622a0c3da331ae2fe07a6ffbd2197dfff62634b247a724bb90a1"
       url "https://github.com/doguyilmaz/tapster/releases/download/v#{version}/tapster_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "5c95812b58d4c516f26b05f72feb3633a8dda5f06ff9768bad29ddbb9fc33b64"
+      sha256 "8482931e625bbfdfc990fe0a64e79aa0eeb47c4645d138b9de367343f144e1ca"
       url "https://github.com/doguyilmaz/tapster/releases/download/v#{version}/tapster_#{version}_linux_amd64.tar.gz"
     end
   end
