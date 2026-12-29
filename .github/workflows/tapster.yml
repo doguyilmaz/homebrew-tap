@@ -46,6 +46,7 @@ jobs:
           TAPSTER_SPARKLE_EBB: ${{ secrets.SPARKLE_KEY_EBB != '' }}
           TAPSTER_SPARKLE_HAFIFPIX2: ${{ secrets.SPARKLE_KEY_HAFIFPIX2 != '' }}
           TAPSTER_SPARKLE_SEMULATOR: ${{ secrets.SPARKLE_KEY_SEMULATOR != '' }}
+          TAPSTER_SPARKLE_EVERTAPE: ${{ secrets.SPARKLE_KEY_EVERTAPE != '' }}
   report:
     needs: check
     if: ${{ !cancelled() && (needs.check.outputs.report == 'true' || (needs.check.result == 'failure' && needs.check.outputs.findings == '')) }}
@@ -106,7 +107,7 @@ jobs:
         if: ${{ !cancelled() }}
         uses: doguyilmaz/tapster@e9af552632ac3c7b7726c8a574bf0be13021c1a2 # v2.11.0
         with: { mode: sparkle, template: 2 }
-        env: { SPARKLE_KEY_AIMSUSAGE: "${{ secrets.SPARKLE_KEY_AIMSUSAGE }}", SPARKLE_KEY_EBB: "${{ secrets.SPARKLE_KEY_EBB }}", SPARKLE_KEY_HAFIFPIX2: "${{ secrets.SPARKLE_KEY_HAFIFPIX2 }}", SPARKLE_KEY_SEMULATOR: "${{ secrets.SPARKLE_KEY_SEMULATOR }}" }
+        env: { SPARKLE_KEY_AIMSUSAGE: "${{ secrets.SPARKLE_KEY_AIMSUSAGE }}", SPARKLE_KEY_EBB: "${{ secrets.SPARKLE_KEY_EBB }}", SPARKLE_KEY_HAFIFPIX2: "${{ secrets.SPARKLE_KEY_HAFIFPIX2 }}", SPARKLE_KEY_SEMULATOR: "${{ secrets.SPARKLE_KEY_SEMULATOR }}", SPARKLE_KEY_EVERTAPE: "${{ secrets.SPARKLE_KEY_EVERTAPE }}" }
       - name: Publish the signed releases
         id: publish
         if: ${{ !cancelled() }}
