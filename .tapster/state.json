@@ -524,6 +524,25 @@
     ],
     "evertape": [
       {
+        "tag": "v0.1.7",
+        "releaseId": 503283431,
+        "checksums": "4c44f6f18c548693943c1faafdebb29f2c18e50d537c48aca54dc66804b4b2be",
+        "status": "published",
+        "app": {
+          "macos": "sequoia",
+          "identifiers": [
+            "org.sparkle-project.DownloaderService",
+            "org.sparkle-project.InstallerLauncher",
+            "com.doguyilmaz.evertape.Autoupdate",
+            "org.sparkle-project.Sparkle.Updater",
+            "org.sparkle-project.Sparkle",
+            "com.doguyilmaz.evertape.server",
+            "com.doguyilmaz.evertape"
+          ],
+          "build": "9"
+        }
+      },
+      {
         "tag": "v0.1.6",
         "releaseId": 503120268,
         "checksums": "87428ac33a018ec0ea10072bc20f17072814bf46ee3eaeafdde57c1353142d79",
